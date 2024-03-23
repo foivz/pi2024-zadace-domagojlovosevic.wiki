@@ -36,6 +36,14 @@ GPS: (Global Positioning System) - Satelitski sustav za određivanje geografske 
 
 ### 1.5. Struktura dokumenata
 
+**Poglavlje 2** se bavi općenitim opisom projekta, što uključuje: perspektivu proizvoda, funkcije, karakteristike korisnika, ograničenja, pretpostavke i ovisnosti o projektu te ostale bitno informacije i šire perspektive.
+
+**Poglavlje 3.** opisuje funkcionalne zahtjeve te dinamiku njihove realizacije.
+
+**Poglavlje 4. **opisuje nefunkcionalne zahtjeve.
+
+A **poglavlje 5.** opisuje skice zaslona.
+
 
 ## 2. Općeniti opis
 
