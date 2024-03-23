@@ -40,7 +40,7 @@ GPS: (Global Positioning System) - Satelitski sustav za određivanje geografske 
 
 **Poglavlje 3.** opisuje funkcionalne zahtjeve te dinamiku njihove realizacije.
 
-**Poglavlje 4. ** opisuje nefunkcionalne zahtjeve.
+**Poglavlje 4.** opisuje nefunkcionalne zahtjeve.
 
 A **poglavlje 5.** opisuje skice zaslona.
 
