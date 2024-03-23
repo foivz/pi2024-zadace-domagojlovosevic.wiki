@@ -1,3 +1,5 @@
+# 3. Funkcionalni zahtjevi
+
 
 Identifikator | FZ-01
 -- | --
@@ -73,3 +75,5 @@ Obrazloženje | Administratori će u samo nekoliko klikova moći vidjeti trenutn
 Način provjere | Aplikacija bi nakon unosa identifikatora autobusa morala prikazati njegovu lokaciju na karti te osnovne informacije.
 Prioritet | 2
 Izvor/Porijeklo | Poduzeće
+
+## 3.1 Dinamika realizacije zahtjeva
