@@ -1,4 +1,4 @@
-## 3. Funkcionalni zahtjevi
+## 3.1. Funkcionalni zahtjevi
 
 
 Identifikator | FZ-01
@@ -76,4 +76,4 @@ Način provjere | Aplikacija bi nakon unosa identifikatora autobusa morala prika
 Prioritet | 2
 Izvor/Porijeklo | Poduzeće
 
-## 3.1 Dinamika realizacije zahtjeva
+## 3.2. Dinamika realizacije zahtjeva
