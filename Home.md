@@ -184,3 +184,33 @@ U inicijalnoj će verziji biti uključene funkcionalnosti pokrivene sljedećim z
 5. FZ-07: Aplikacije će korisniku putniku omogućiti izračun trajanja putovanja za uneseno mjesto polaska i dolaska.
 
 Dok će u idućoj verziji biti pokriveni ostali funkcionalni zahtjevi.
+
+
+## 4. Nefunkcionalni zahtjevi
+
+### 4.1. Izgled softvera
+
+* NFZ-01: Aplikacija mora pratiti vizualni identitet javnog gradskog poduzeća Varaždinski Buseki.
+* NFZ-02: Aplikacija mora sadržavati intuitivno grafičko sučelje koje će osigurati ugodno korisničko iskustvo.
+* NFZ-03: Aplikacija se svojim grafičkim sučeljem i vizualnim identitetom mora uklapati u vizualni identitet ostalih digitalnih proizvoda pod okriljem Varaždinske županije.
+
+### 4.2. Upotrebljivost softvera
+* NFZ-04: Aplikacija svojim grafičkim sučeljem mora osigurati najvišu razinu (AAA) digitalne pristupačnosti za slijepe, slabovidne te korisnike sa daltonizmom.
+* NFZ-05: Grafičko sučelje aplikacije mora biti prlagođeno za korisnike koji boluju od epilepsije te ne smije (koliko je razumno moguće) izazivati epileptičke napadaje.
+* NFZ-06: Aplikacija mora sadržavati intuitivnu navigaciju koja će korisnike u svakom trenutku informirati gdje u aplikaciji se nalaze, te gdje je potrebno omogućiti vraćanje na prethodnu stavku navigacije.
+* NFZ-07: Aplikacija mora osigurati korištenje putnicima bez nužnosti registracije za sve funkcionalnosti za koje je to moguće, a posebice za kupovinu karata i praćenje voznoga reda.
+
+
+### 4.3. Performanse
+* NFZ-08: Aplikacija mora osigurati minimalnu dostupnost 99.5% vremena u periodu od jedne (1) kalendarske godine.
+* NFZ-09: Aplikacija mora osigurati industrijski standard od maksimalno dvije (2) sekunde za vremena čekanja gdje god je to moguće.
+
+
+### 4.4. Izvođenje i okruženje
+* NFZ-11: Aplikacija mora podržavati izvođenje na IOS, Android, MACOS te Windows računalima te mobilnim uređajima.
+
+### 4.5. Sigurnost i privatnost
+* NFZ-12: Aplikacija će sukladno sa GDPR odredbama čuvati i kriptirati podatke o korisnicima.
+
+### 4.6. Ostalo
+Nema ostalih nefunkcionalnih zahtjeva.
