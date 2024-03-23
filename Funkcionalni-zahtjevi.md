@@ -7,3 +7,13 @@ Način provjere | Pokušaj pristupa voznom redu u aplikaciji.
 Prioritet | 1
 Izvor/Porijeklo | Gradski prijevoz Varaždin (u nastavku poduzeće)
 
+
+
+Identifikator | FZ-02
+-- | --
+Zahtjev | Aplikacija će korisnicima (putnicima) omogućiti kupovinu karata.
+Obrazloženje | Pristupom aplikaciji, u njenoj će navigaciji biti prominent stavka “kupovina karte”. Pritiskom na nju korisnik će otići na zaslon koji mu omogućuje kupovinu karte.
+Način provjere | Korisnik kupuje kartu te ju dobiva na korištenje.
+Prioritet | 1
+Izvor/Porijeklo | Poduzeće
+
