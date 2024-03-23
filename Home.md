@@ -71,6 +71,7 @@ Kako je već spomenuto, ova platforma je namjenjena nekoliko tipova korisnika. O
 
 Nadalje, vezano za putnike te kako je prethodno opisano, pri razvoju ove platforme mislilo se o različitim razinama pismenosti, različitim govornim jezicima ali i različitim navikama korištenja. Sukladno tome neki od arhetipova putnika su redovni putnik, turist te povremeni putnik. Svaka od tih kategorija zahtjeva neke prilagodbe koje su djelomično već i opisane.
 
+### 2.4. Ograničenja
 
 Neka od ograničenja koja valja imati na umu pri razvoju ove platforme:
 
@@ -82,3 +83,13 @@ Neka od ograničenja koja valja imati na umu pri razvoju ove platforme:
 
 
 4. Tehnička pismenost korisnika - kao što je prethodno opisano, nemoguće je očekivati stopostotnu prihvaćenost kod čitavog ciljanog segmenta korisnika. Stoga se moraju provoditi i mjere koje će osigurati inkluzivitet ka svim korisnicima, neovisno o njihovom stupnju tehničke pismenosti.
+
+### 2.5. Pretpostavke i ovisnosti
+
+Osnovna je pretpostavka dinamičnost sustava. To se najviše očituje u potrebi za promjenama voznog reda uslijed različite potražnje za prijevozom (primjerice preko ljeta kada je ona osjetno slabija). Nadalje, kako je već opisano - ova platforma se gradi sa ciljem budućih integracija sa različitim drugim gradskim ali i županijskim sustavima.
+
+Posljednje, valja napomenuti i ovisnost o ispravnoj integraciji sa vanjskim API-jevima kao što su Google, GPS te potencijalno i API koji će putnicima u aplikaciji reći i očekivanu vremensku prognozu za njihovo planirano vrijeme polaska kako bi im olakšali planiranje.
+
+### 2.6. Ostalo
+
+Glavna karakteristika visoke kvalitete ove platforme mora biti fleksibilnost i prilagodljivost. Brza i jednstavna prilagodljivost promjenama u potražnji, ali i prilagodljivost zakonskim regulativama. Također je važna razina pristupačnosti (eng. accessibility) koja je zapravio dio regulativne domene s obzirom da su državne službe (ali i progresivno proizvodi privatnih poduzeća koji su namjenjeni javnoj uporabi) obavezni biti digitalno pristupačni korisnicima raznih pozadina. To uključuje, ali nike ograničeno na: slijepe i slabovidne, korisnike sa daltonizmom, korisnike sa epilepsijom te disleksijom. Napominjemo da digitalni proizvodi koju nisu uskladu sa regulativama digitalne pristupačnosti mogu biti izvor pravnih i financijskih sankcija.
