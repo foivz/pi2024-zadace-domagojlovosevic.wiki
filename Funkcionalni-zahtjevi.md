@@ -77,3 +77,13 @@ Prioritet | 2
 Izvor/Porijeklo | Poduzeće
 
 ## 3.2. Dinamika realizacije zahtjeva
+
+U inicijalnoj će verziji biti uključene funkcionalnosti pokrivene sljedećim zahtjevima:
+
+1. FZ-01: Aplikacija će svakom tipu korisnika omogućiti pristup čitavom voznom redu.
+2. FZ-02: Aplikacija će korisnicima (putnicima) omogućiti kupovinu karata.
+3. FZ-03: Aplikacija će putnicima omogućiti beskontaktnu ovjeru karte u autobusu.
+4. FZ-06: Aplikacija će korisnicima omogućiti prijavu.
+5. FZ-07: Aplikacije će korisniku putniku omogućiti izračun trajanja putovanja za uneseno mjesto polaska i dolaska.
+
+Dok će u idućoj verziji biti pokriveni ostali funkcionalni zahtjevi.
