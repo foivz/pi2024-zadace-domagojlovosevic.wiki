@@ -222,3 +222,8 @@ Dok će u idućoj verziji biti pokriveni ostali funkcionalni zahtjevi.
 
 ### 4.6. Ostalo
 Nema ostalih nefunkcionalnih zahtjeva.
+
+## 5. Skice
+
+U nastavku su priložene skice za neke od osnovnih funkcionalnosti pokrivene nekim od funkcionalnih ali i nefunkcionalnih zahtjeva.
+
