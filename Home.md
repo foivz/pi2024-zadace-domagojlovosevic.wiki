@@ -63,7 +63,7 @@ VaraždinBus platforma je zamišljena i razvijena imajući na umu nekoliko tipov
 
 2. Praćenje voznog reda - korisnici će moći vidjeti točna vremena polazaka autobusa sa svih stanica što će im omogućiti sukladno planiranje vlastitog rasporeda. Ova se funkcinalnost naslanja na prethodno opisanu ali i na neke koje tek slijede.
 
-3. Online kupovinu karata - aplikacije će korisnicima (neovisno o jeziku koji govore) omogućiti da u samo nekoliko klikova sigurno mogu kupiti karte za prijevoz. Uz ovo dolazi i funkcionalnost pohrane karte (primjerice mjesečne) u aplikaciji. No uzevši u obzir različite razine tehničke pismenosti kod putnika, ova platforma ne ukida fizičku kupovinu karata - već planira veliko olakšanje putnicima ali i poduzeću na način da će prema studijama s korisnicima gotovo 80% putnika prijeći na online kupovinu karte. Također valja napomenuti da će se kupovina karte moći obaviti bez potrebe da se kreira korisnički račun, što ima za cilj dodatno smanjenje trenja kod prihvaćanja korisnika ove platforme.
+3. Unos nove autobusne linije - kako bi se mogli prilagođavati promjenama na tržištu te promjenama u potražnji (s obzirom da Varaždin postaje atraktivna turistička destinacija) potrebno je da VaraždinBus omogući lake izmjene postojećih ili dodavanje novih linija.
 
 4. Validaciju karte u autobusu - nastavno na prethodnu funkcionalnost, putnici će moći beskontaktno očitati svoju kartu (jednokratnu, dnevnu ili mjesečnu) u autobusu te će se na taj način rasteretiti vozači ali i ubrzati sam proces ukrcaja putnika u autobuse.
 
@@ -128,9 +128,9 @@ Izvor/Porijeklo | Poduzeće
 
 Identifikator | FZ-03
 -- | --
-Zahtjev | Aplikacija će putnicima omogućiti beskontaktnu ovjeru karte u autobusu.
-Obrazloženje | Putnici će pri ulasku u autobus u aplikaciji otvoriti kartu te će ju na ulasku u autobus skenirati.
-Način provjere | Aplikacija će provjeravati broj karte sa identifikatorima prodanih karata u bazi podataka te će se na temelju toga moći prepoznati eventualni pokušaj prevare.
+Zahtjev | Aplikacija će korisnicima omogućiti uređivanje postojeće autobusne linije.
+Obrazloženje | Na zaslonu sa pregledom svih autobusnih linija, korisnik će moći pritisnuti na jednu - što mu otvara zaslon sa detaljnim pregledom te linije gdje može brisati ili dodavati stanice ili obrisati liniju.
+Način provjere | Aplikacija će memorirati sve linije te nakon što korisnik obavi promjene (ili obriše liniju) će ga dodatno pitati za potvrdu takve radnje. Ako korisnik odabere da zaista želi obrisati liniju ili phraniti promjene - aplikacija će to realizirati i u čitavom će sustavu promjena biti vidljiva
 Prioritet | 1
 Izvor/Porijeklo | Poduzeće
 
@@ -139,7 +139,7 @@ Izvor/Porijeklo | Poduzeće
 Identifikator | FZ-04
 -- | --
 Zahtjev | Aplikacija će korisniku tipa vozač omogućiti praćenje popunjenosti vozila.
-Obrazloženje | Budući da će putnici na ulasku u autobus morat kupiti kartu ili ju verificirati, vozač će moći pratiti popunjenost vozila i sukladno tome ne uzimati nove putnike ako je to potrebno.
+Obrazloženje | Budući da će putnici na ulasku u autobus morat kupiti kartu ili ju verificirati, vozač (ali i sjedište) će moći pratiti popunjenost vozila i sukladno tome ne uzimati nove putnike ako je to potrebno.
 Način provjere | Aplikacija koristi podatke o verifikaciji karata i na dashboard vozači prikazuje broj putnika u autobusu naspram kapaciteta.
 Prioritet | 2
 Izvor/Porijeklo | Poduzeće
@@ -157,7 +157,7 @@ Izvor/Porijeklo | Poduzeće
 Identifikator | FZ-06
 -- | --
 Zahtjev | Aplikacija će korisnicima omogućiti prijavu
-Obrazloženje | Korisnik unosi email i lozinku te ga aplikacija autorizira sukladno tipu korisnika (putnik, vozač ili administrator)
+Obrazloženje | Korisnik unosi email i lozinku te ga aplikacija autorizira sukladno tipu korisnika ( vozač ili administrator)
 Način provjere | Prilikom unosa podataka u input polja, aplikacija uspoređuje unesene podatke sa onima u bazi i sukladno tome autorizira korisnika.
 Prioritet | 1
 Izvor/Porijeklo | Poduzeće
@@ -165,9 +165,9 @@ Izvor/Porijeklo | Poduzeće
 
 Identifikator | FZ-07
 -- | --
-Zahtjev | Aplikacije će korisniku putniku omogućiti izračun trajanja putovanja za uneseno mjesto polaska i dolaska.
-Obrazloženje | Vrlo slično kao primjerice Google Maps, korisnik će u aplikaciju moći unjeti mjesto polaska (ili podijeliti svoju trenutnu lokaciju) te destinaciju na koju želi ići. Te će mu aplikacija prikazati autobusnu liniju kojom treba ići, stanicu sa koje treba poći, vrijeme polaska autobusa te ukupno trajanje putovanja.
-Način provjere | Aplikacija bi korisniku trebala prikazati prethodno navedene podatke te ga usmjeravati kroz putovanje.
+Zahtjev | Aplikacije će korisniku omogućiti prikaz lokacije autobusa za određenu liniju.
+Obrazloženje | Na zaslonu detalja o pojedinoj autobusnoj liniji, korisnik će vidjet čitavu trasu kojom ta linija vozi, stanice na njoj te trenutnu lokaciju autobusa.
+Način provjere | Aplikacija bi korisniku trebala prikazati prethodno navedene podatke.
 Prioritet | 1
 Izvor/Porijeklo | Poduzeće
 
@@ -175,8 +175,8 @@ Izvor/Porijeklo | Poduzeće
 
 Identifikator | FZ-08
 -- | --
-Zahtjev | Aplikacija će korisnicima iz backoffice-a (administratorima) omogućiti praćenje uživo određenog autobusa na karti prema njegovom ID-u.
-Obrazloženje | Administratori će u samo nekoliko klikova moći vidjeti trenutnu lokaciju određenog vozila, podatke o vozaču, količinu goriva u rezervoaru, rutu kojom vozi, popunjenost te eventualne obavijesti od vozača
+Zahtjev | Povezano (te slično kao FZ-07) aplikacija će korisnicima iz backoffice-a (administratorima) omogućiti praćenje uživo određenog autobusa na karti prema njegovom ID-u.
+Obrazloženje | Administratori će pretragom autobusa po ID-u moći vidjeti trenutnu lokaciju određenog vozila, podatke o vozaču, količinu goriva u rezervoaru, rutu kojom vozi, popunjenost te eventualne obavijesti od vozača
 Način provjere | Aplikacija bi nakon unosa identifikatora autobusa morala prikazati njegovu lokaciju na karti te osnovne informacije.
 Prioritet | 2
 Izvor/Porijeklo | Poduzeće
@@ -186,10 +186,10 @@ Izvor/Porijeklo | Poduzeće
 U inicijalnoj će verziji biti uključene funkcionalnosti pokrivene sljedećim zahtjevima:
 
 1. FZ-01: Aplikacija će svakom tipu korisnika omogućiti pristup čitavom voznom redu.
-2. FZ-02: Aplikacija će korisnicima (putnicima) omogućiti kupovinu karata.
-3. FZ-03: Aplikacija će putnicima omogućiti beskontaktnu ovjeru karte u autobusu.
+2. FZ-02: Aplikacija će korisnicima omogućiti unos nove autobusne linije.
+3. FZ-03: Aplikacija će korisnicima omogućiti uređivanje postojeće autobusne linije.
 4. FZ-06: Aplikacija će korisnicima omogućiti prijavu.
-5. FZ-07: Aplikacije će korisniku putniku omogućiti izračun trajanja putovanja za uneseno mjesto polaska i dolaska.
+5. FZ-07: Aplikacije će korisniku omogućiti prikaz lokacije autobusa za određenu liniju.
 
 Dok će u idućoj verziji biti pokriveni ostali funkcionalni zahtjevi.
 
@@ -230,7 +230,7 @@ Skica 1. Prijava (FZ-06)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298117-ca0c1f9f-189b-426c-980b-2f1c7f995ef5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI3NDIsIm5iZiI6MTcxMTI3MjQ0MiwicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MTE3LWNhMGMxZjlmLTE4OWItNDI2Yy05ODBiLTJmMWM3Zjk5NWVmNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI3MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03MmU3NTMxMjJjNzc5MWNjZGM1OTFiMzkzNWNhODhhNDQwMjc4MWUzMDFhZTI1MjlhZTI5ODk4NGZhODNiZjJlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.8LxAN9Go_NPdtriM94MRMLUFbyKLa2Bf5Ult1KX03jg)
 
-Skica 2. Provjera popunjenosti autobusa (FZ-04)
+Skica 2. Aplikacije će korisniku omogućiti prikaz lokacije autobusa za određenu liniju. (FZ-07)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298001-238c083b-9e32-487f-bcce-d20797664338.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI1NTEsIm5iZiI6MTcxMTI3MjI1MSwicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MDAxLTIzOGMwODNiLTllMzItNDg3Zi1iY2NlLWQyMDc5NzY2NDMzOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI0MTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jY2QwMjExYTNmNzU5MTJiMDAzMzFjYTI1ZGU1MzkyZDUzNmNhZTM0YTk2ZWFiZWNlZWM0MWIyNWY5YTk3ZDkzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.4gVqAr-1yvXTO73RpRZdTEqlBa2TkFauJrEubmlji5w)
 
@@ -238,7 +238,7 @@ Skica 3. Unos nove linije (FZ-03)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298160-69ead52e-5a74-4496-b44a-d78e371c3fe0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI3NzMsIm5iZiI6MTcxMTI3MjQ3MywicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MTYwLTY5ZWFkNTJlLTVhNzQtNDQ5Ni1iNDRhLWQ3OGUzNzFjM2ZlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI3NTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YWVmNjVhM2VlMmMxMTliZTZmMjNmZjllYzFhYWRjNTU3YzMyNzg5Nzk3MzcwNzQ2N2UwNGZhZDFlNjcyMTkzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.jkHVpJv5rnjImeuiHESoN-JzWLfvAq0jdwpjKfOErgU)
 
-Skica 4. Kupovina karte (FZ-02)
+Skica 4. Aplikacija će korisnicima omogućiti unos nove autobusne linije (FZ-02)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298187-b603da32-3901-436e-8371-83116ff5c2a0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI4MTQsIm5iZiI6MTcxMTI3MjUxNCwicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MTg3LWI2MDNkYTMyLTM5MDEtNDM2ZS04MzcxLTgzMTE2ZmY1YzJhMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI4MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZTZmNzkyNjE1NzViYzc4YjAzNTJkNWIzZDc3OGEwMjJmOGMwMzI4ZmJiZDYzYmRjZjViYTc0MWMzYzQ2ZWM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.xNwIbZdUjlbwLALDqfxfih2z1xO-5e99bL0Xyq7lxkQ)
 
