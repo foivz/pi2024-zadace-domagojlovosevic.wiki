@@ -108,7 +108,7 @@ Glavna karakteristika visoke kvalitete ove platforme mora biti fleksibilnost i p
 
 Identifikator | FZ-01
 -- | --
-Zahtjev | Aplikacija će svakom tipu korisnika omogućiti pristup čitavom voznom redu.
+Zahtjev | Aplikacija će korisniku omogućiti pristup čitavom voznom redu.
 Obrazloženje | Nakon što u aplikaciji korisnik pritisne dugme sa nazivom “Vozni red” korisnik će vidjeti čitav vozni red autobusa za sve stanice te će moći pretraživati vozni red po stanicama.
 Način provjere | Pokušaj pristupa voznom redu u aplikaciji.
 Prioritet | 1
@@ -118,9 +118,9 @@ Izvor/Porijeklo | Gradski prijevoz Varaždin (u nastavku poduzeće)
 
 Identifikator | FZ-02
 -- | --
-Zahtjev | Aplikacija će korisnicima (putnicima) omogućiti kupovinu karata.
-Obrazloženje | Pristupom aplikaciji, u njenoj će navigaciji biti prominent stavka “kupovina karte”. Pritiskom na nju korisnik će otići na zaslon koji mu omogućuje kupovinu karte.
-Način provjere | Korisnik kupuje kartu te ju dobiva na korištenje.
+Zahtjev | Aplikacija će korisnicima omogućiti unos nove autobusne linije
+Obrazloženje | Pristupom aplikaciji, u njenoj će navigaciji biti prominent stavka “dodaj liniju”. Pritiskom na nju korisnik će otići na zaslon koji mu omogućava unošenje nove vozne linije.
+Način provjere | Korisnik unosi novu autobusnu liniju u sustav.
 Prioritet | 1
 Izvor/Porijeklo | Poduzeće
 
@@ -206,16 +206,15 @@ Dok će u idućoj verziji biti pokriveni ostali funkcionalni zahtjevi.
 * NFZ-04: Aplikacija svojim grafičkim sučeljem mora osigurati najvišu razinu (AAA) digitalne pristupačnosti za slijepe, slabovidne te korisnike sa daltonizmom.
 * NFZ-05: Grafičko sučelje aplikacije mora biti prlagođeno za korisnike koji boluju od epilepsije te ne smije (koliko je razumno moguće) izazivati epileptičke napadaje.
 * NFZ-06: Aplikacija mora sadržavati intuitivnu navigaciju koja će korisnike u svakom trenutku informirati gdje u aplikaciji se nalaze, te gdje je potrebno omogućiti vraćanje na prethodnu stavku navigacije.
-* NFZ-07: Aplikacija mora osigurati korištenje putnicima bez nužnosti registracije za sve funkcionalnosti za koje je to moguće, a posebice za kupovinu karata i praćenje voznoga reda.
 
 
 ### 4.3. Performanse
-* NFZ-08: Aplikacija mora osigurati minimalnu dostupnost 99.5% vremena u periodu od jedne (1) kalendarske godine.
-* NFZ-09: Aplikacija mora osigurati industrijski standard od maksimalno dvije (2) sekunde za vremena čekanja gdje god je to moguće.
+* NFZ-07: Aplikacija mora osigurati minimalnu dostupnost 99.5% vremena u periodu od jedne (1) kalendarske godine.
+* NFZ-08: Aplikacija mora osigurati industrijski standard od maksimalno dvije (2) sekunde za vremena čekanja gdje god je to moguće.
 
 
 ### 4.4. Izvođenje i okruženje
-* NFZ-11: Aplikacija mora podržavati izvođenje na IOS, Android, MACOS te Windows računalima te mobilnim uređajima.
+* NFZ-9: Aplikacija mora podržavati izvođenje na Windows računalima.
 
 ### 4.5. Sigurnost i privatnost
 * NFZ-12: Aplikacija će sukladno sa GDPR odredbama čuvati i kriptirati podatke o korisnicima.
@@ -235,7 +234,7 @@ Skica 2. Provjera popunjenosti autobusa (FZ-04)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298001-238c083b-9e32-487f-bcce-d20797664338.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI1NTEsIm5iZiI6MTcxMTI3MjI1MSwicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MDAxLTIzOGMwODNiLTllMzItNDg3Zi1iY2NlLWQyMDc5NzY2NDMzOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI0MTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jY2QwMjExYTNmNzU5MTJiMDAzMzFjYTI1ZGU1MzkyZDUzNmNhZTM0YTk2ZWFiZWNlZWM0MWIyNWY5YTk3ZDkzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.4gVqAr-1yvXTO73RpRZdTEqlBa2TkFauJrEubmlji5w)
 
-Skica 3. Ovjeravanje karte (FZ-03)
+Skica 3. Unos nove linije (FZ-03)
 
 ![Slika 1. Provjera popunjenosti autobusa](https://private-user-images.githubusercontent.com/162149457/316298160-69ead52e-5a74-4496-b44a-d78e371c3fe0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTEyNzI3NzMsIm5iZiI6MTcxMTI3MjQ3MywicGF0aCI6Ii8xNjIxNDk0NTcvMzE2Mjk4MTYwLTY5ZWFkNTJlLTVhNzQtNDQ5Ni1iNDRhLWQ3OGUzNzFjM2ZlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyNFQwOTI3NTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YWVmNjVhM2VlMmMxMTliZTZmMjNmZjllYzFhYWRjNTU3YzMyNzg5Nzk3MzcwNzQ2N2UwNGZhZDFlNjcyMTkzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.jkHVpJv5rnjImeuiHESoN-JzWLfvAq0jdwpjKfOErgU)
 
